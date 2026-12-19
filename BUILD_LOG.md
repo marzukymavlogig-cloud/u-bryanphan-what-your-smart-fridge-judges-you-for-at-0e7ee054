@@ -21,3 +21,9 @@
   (109 bytes including trailing newline).
 - README carries the three live make.fun badges and the bounty link.
 - No claim code in this log.
+- Revision: rewrote `main.ts` in two separate in-session write messages
+  (kit check `thinking_revised`): header/criteria/clusters A-C first, then
+  clusters D/finalists/rationale/code appended. Drafts regrouped by
+  saturation cluster; output line unchanged exactly (108 chars).
+  Retested twice with different `MAKEFUN_OUTPUT_DIR`; `cmp` identical,
+  109 bytes with newline.
